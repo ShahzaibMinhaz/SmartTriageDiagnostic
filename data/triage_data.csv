@@ -1,0 +1,14 @@
+id,referral_text,urgency
+1,"Persistent cough and chest pain. Suspect pneumonia. Please perform a chest X-ray urgently.",Urgent
+2,"Fall from height. Severe back pain. Rule out vertebral fracture. MRI recommended.",Urgent
+3,"Chronic headaches with visual disturbances. Neurology advised CT brain scan.",Routine
+4,"Abdominal pain, possibly kidney stones. Ultrasound may be appropriate. Routine case.",Routine
+5,"Shortness of breath, elevated D-dimer. Rule out PE. Urgent CT angiogram needed.",Emergent
+6,"High fever, chills, and flank pain. Suspect pyelonephritis. Needs imaging soon.",Urgent
+7,"Mild dizziness. History of migraines. Consider CT scan if persists.",Routine
+8,"Car accident, unconscious. Immediate brain imaging needed.",Emergent
+9,"New onset seizures. Rule out space-occupying lesion. Urgent CT advised.",Urgent
+10,"Routine follow-up imaging for known cyst. No urgency.",Routine
+11,"Gunshot wound to abdomen. Immediate surgical planning. Emergent CT required.",Emergent
+12,"Recurrent headaches, unclear cause. Routine imaging preferred.",Routine
+13,"Suspected stroke. Sudden facial droop and confusion. Emergent MRI needed.",Emergent
